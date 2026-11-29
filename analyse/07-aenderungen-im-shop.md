@@ -27,12 +27,13 @@ Gemacht über den WordPress.com/Jetpack-Zugang auf wiesi-factory.at.
 | **Fixe Kauf-Leiste am Handy** (Plugin `wf-shop-infos` 1.2.2): auf Produktseiten nach dem Preis „Preis · Jetzt gestalten ↓“, im Konfigurator „Zum Warenkorb ↓“; verschwindet, sobald der echte Button sichtbar ist. Live getestet. | Plugin `wf-shop-infos` | Abschnitt 5 im Plugin entfernen |
 | **Versandklasse PM 70** (mittlere, „große Versandtasche“) für die Sitzbezug-Konfiguratoren Motocross Bezug (13769), BKS Custom (15583) und Nithrone Custom (15695) gesetzt – vorher hatten sie keine Versandklasse. Danach alle Produkte der Kategorie „Sitzbezüge“ geprüft: alle auf PM 70, Varianten auf „wie Hauptprodukt“ (Protokoll `wf_vk_assign2_log`). Über das Hilfsplugin `wf-versandklasse` (danach deaktiviert, Protokoll in Option `wf_vk_assign_log`). | Produkte 13769, 15583, 15695 | Versandklasse im Produkt leeren |
 | **Verkauf nur noch an Österreich + EU (27 Länder)**: WooCommerce „Verkaufen an bestimmte Länder“, Lieferung an alle Verkaufsländer. Versandzone „Schweiz“ gelöscht. Checkout geprüft: nur noch 27 Länder auswählbar, AT 7,08 € / DE 16,68 € funktionieren. Alte Werte inkl. Schweiz-Zone in Option `wf_vk_countries_backup`. | WooCommerce → Einstellungen → Allgemein / Versand | „Verkaufen an alle Länder“, Zone Schweiz neu anlegen |
+| **Seite „Versand & Ablauf“** veröffentlicht unter `/versand/` (Seite 15703): Ablauf, Lieferzeit, Versandkosten AT/EU nach Verpackung, gratis ab 300 €, Bezahlung, Reklamation/Rückgabe. Verlinkt in „Footer 3“ (nach Widerrufsbelehrung) und im Handy-Menü (vor „Über uns“). Yoast-Titel und -Beschreibung gesetzt. | Seite 15703, Menüpunkte 15716, 15717 | Seite auf Entwurf, Menüpunkte löschen |
 | **Handy-Menü aktiv** (siehe unten) | Menü „Handy-Menü“ (ID 256) am Ort „Handheld-Menü“ + Widget `block-2` in „Footer Spalte 1“ | Menü-Ort leeren, Widget entfernen |
 
 ## Handy-Menü
 
 Das neue Menü **„Handy-Menü“** (ID 256) hat diese Punkte:
-Semi-Custom Dekore · Full Custom · Factory Style Dekore · Plastics · Scheinwerfer · Felgensticker · Zubehör · Bewertungen · Kontakt.
+Semi-Custom Dekore · Full Custom · Factory Style Dekore · Plastics · Scheinwerfer · Felgensticker · Zubehör · Bewertungen · Versand & Ablauf · Über uns · Kontakt.
 
 Das Child-Theme enthält CSS-Regeln (`.main-navigation .menu { position: fixed; … }`), die nur mit der alten Seitenliste funktionieren. Ohne Korrektur stand das neue Menü dauerhaft offen und quer über der Seite. Die Korrektur steht in `handy-menue-fix.css`.
 
