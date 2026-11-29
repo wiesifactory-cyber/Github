@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Wiesi Factory Shop-Infos
- * Description: Zeigt auf Semi-Custom-Dekorseiten unter dem Preis Lieferzeit und Gratisversand-Schwelle an und lädt Kundenvideos im CusRev-Bewertungsslider erst beim Antippen (spart ca. 11 MB auf der Startseite).
- * Version: 1.2.2
+ * Description: Zeigt auf Semi-Custom-, Factory-Style- und Full-Custom-Seiten unter dem Preis Lieferzeit und Gratisversand-Schwelle an und lädt Kundenvideos im CusRev-Bewertungsslider erst beim Antippen (spart ca. 11 MB auf der Startseite).
+ * Version: 1.3.0
  * Author: Wiesi Factory
  */
 
@@ -10,14 +10,26 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-/* Texte zentral, damit sie leicht anzupassen sind. */
+/* Texte zentral, damit sie leicht anzupassen sind.
+ * Pro Gruppe: Produktkategorie-IDs und die Zeilen, die dort unter dem Preis stehen.
+ * 151 = Semi Custom Dekor, 215 = Factory Style Dekore, 92 = Full Custom. */
 function wf_shop_infos_config() {
+	$versand = array( 'icon' => 'truck', 'text' => 'Gratisversand ab 300 € (AT/EU)' );
 	return array(
-		// Produktkategorie-IDs, auf deren Produkten die Zeile erscheint (151 = Semi Custom Dekor).
-		'categories' => array( 151 ),
-		'lines'      => array(
-			array( 'icon' => 'clock', 'text' => 'Lieferung 14–20 Tage nach deiner Freigabe' ),
-			array( 'icon' => 'truck', 'text' => 'Gratisversand ab 300 € (AT/EU)' ),
+		array(
+			'categories' => array( 92 ),
+			'lines'      => array(
+				array( 'icon' => 'clock', 'text' => 'Lieferung 14–20 Tage nach Freigabe deines finalen Designentwurfs' ),
+				$versand,
+			),
+		),
+		array(
+			'categories' => array( 151, 215 ),
+			'exclude'    => array( 56 ), // Zubehör (z. B. Filzrakel liegt auch in Factory Dekore).
+			'lines'      => array(
+				array( 'icon' => 'clock', 'text' => 'Lieferung 14–20 Tage nach deiner Freigabe' ),
+				$versand,
+			),
 		),
 	);
 }
@@ -32,8 +44,24 @@ add_action(
 		if ( ! $product instanceof WC_Product ) {
 			return;
 		}
-		$cfg = wf_shop_infos_config();
-		if ( ! has_term( $cfg['categories'], 'product_cat', $product->get_id() ) ) {
+		$cfg = null;
+		foreach ( wf_shop_infos_config() as $group ) { // erste passende Gruppe gewinnt.
+			$cats = $group['categories'];
+			foreach ( $group['categories'] as $parent ) { // Unterkategorien (z. B. Factory Style → Aprilia) mitnehmen.
+				$children = get_term_children( $parent, 'product_cat' );
+				if ( is_array( $children ) ) {
+					$cats = array_merge( $cats, $children );
+				}
+			}
+			if ( ! empty( $group['exclude'] ) && has_term( $group['exclude'], 'product_cat', $product->get_id() ) ) {
+				continue;
+			}
+			if ( has_term( $cats, 'product_cat', $product->get_id() ) ) {
+				$cfg = $group;
+				break;
+			}
+		}
+		if ( ! $cfg ) {
 			return;
 		}
 		$icons = array(
