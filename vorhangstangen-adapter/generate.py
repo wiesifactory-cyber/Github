@@ -1,7 +1,7 @@
 import trimesh, numpy as np
 from trimesh.creation import cylinder, box
 
-def adapter(kragen, stange_d=20, halter_d=30, auflage_b=23, spiel_in=0.3, spiel_aus=0.2,
+def adapter(kragen, stange_d=20, halter_d=30, auflage_b=25, spiel_in=0.3, spiel_aus=0.2,
             schlitz=1.2, kragen_d=34, kragen_h=2, kragen_luft=0.6, sec=128):
     innen, aussen = stange_d + spiel_in, halter_d - spiel_aus
     mitte = auflage_b + (kragen_luft if kragen else 0)
