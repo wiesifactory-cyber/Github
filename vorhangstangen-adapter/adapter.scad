@@ -4,7 +4,7 @@
 stange_d   = 20;    // Durchmesser Vorhangstange
 halter_d   = 30;    // Durchmesser, fuer den die Halterung gemacht ist
 auflage_b  = 25;    // Breite der Auflageflaeche der Halterung
-spiel_in   = 0.3;   // Spiel zur Stange (Durchmesser)
+spiel_in   = 0;     // Spiel zur Stange (Durchmesser)
 spiel_aus  = 0.2;   // Untermass aussen, damit er sicher in die Halterung passt
 schlitz    = 1.2;   // Laengsschlitz (0 = ohne)
 kragen     = true;  // Kragen links/rechts, damit der Adapter nicht seitlich wandert
