@@ -37,9 +37,10 @@ Stand 28.12.2026. Grundlage sind Code, gespeicherte Seiten und Bildschirmfotos a
 - **Lösung:** Startseite und Versandseite an die Kasse angleichen. Die AGB habe ich nicht angefasst, das entscheidest du.
 - **Aufwand:** klein
 
-### 5. Aussagen, die du belegen können musst (nicht prüfbar)
-- „Über 3000 Fahrer vertrauen uns“ und „5,0 / 43 Bewertungen“ (`startseite.html:316`) sind fest eingetragen. Die 43 veralten mit jeder neuen Bewertung.
-- **Lösung:** Zahl 3000 aus den Bestellungen belegen. Bei den Sternen den Stand dazuschreiben oder regelmäßig nachziehen.
+### 5. Google-Sterne sind fest eingetragen (Belegt)
+- „Über 3000 Fahrer vertrauen uns“ (`startseite.html:316`): von Michael am 28.12. bestätigt, bleibt so.
+- „5,0 / 43 Bewertungen“ ist fest eingetragen und veraltet mit jeder neuen Bewertung.
+- **Lösung:** Bei den Sternen den Stand dazuschreiben oder regelmäßig nachziehen.
 - **Aufwand:** klein
 
 ## B. Kaufweg am Handy
