@@ -1,7 +1,6 @@
-# Folien-Vorschau: 51 korrigierte Schriftmasken (Entwurf, nicht im Shop)
+# Folien-Vorschau: 51 korrigierte Schriftmasken (live seit 1.1.2027)
 
-- `wf-folie-schrift-N-v3.webp`: korrigierte Maskenbögen, verlustfrei. Nur die Felder der 51 Kombinationen sind anders als live, alles andere ist gleich.
-- Bogen 1 enthält auch die schon live geschaltete Korrektur Buddy auf KTM EXC.
-- Einbau: über das Plugin `plugins/wf-folienmaske` (neue Version, die alle diese Bögen ersetzt). **Erst nach Freigabe durch Michael.**
+- Maskenbögen: `plugins/wf-folienmaske/wf-folie-schrift-N-v3.webp`, verlustfrei. Nur die Felder der 51 Kombinationen sind anders als vorher. Bogen 1 enthält auch die frühere Korrektur Buddy auf KTM EXC.
+- Im Shop über das Plugin „Wiesi Factory Folienmaske“ 1.1.0. Ausschalten stellt die ursprünglichen Masken wieder her.
 - `skripte/`: so wurden die Masken gebaut und geprüft (brauchen die Shop-Bilder als Arbeitskopie, laufen also nicht allein aus dem Repo).
-- Geprüft: Full Holo und Full Chrome für alle 51. Nicht geprüft: Neon, andere Farben, die Layout-Bilder.
+- Geprüft: Full Holo und Full Chrome für alle 51, live je ein Design pro Bogen. Nicht geprüft: Glitzer, Neon, andere Farben, die Layout-Bilder.
