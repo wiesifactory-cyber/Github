@@ -32,6 +32,7 @@ Gemacht über den WordPress.com/Jetpack-Zugang auf wiesi-factory.at.
 | **Folien-Vorschau Buddy/KTM EXC korrigiert** (01.01.2027): Bei Chrom, Holo und Glitter war das „I“ von WIESI am Tankspoiler abgeschnitten. Neue Schriftmaske, geladen über das Plugin `wf-folienmaske` 1.0.0. Live geprüft (Buddy KTM/Rieju, Blaze KTM). | Plugin `wf-folienmaske` | Plugin deaktivieren |
 | **Folien-Vorschau: 51 weitere Kombinationen korrigiert** (01.01.2027): Schriftmasken für 51 Kombinationen aus Design und Bike neu, Plugin `wf-folienmaske` 1.1.0. Einzelheiten in `folienmasken-51/LIESMICH.md`. | Plugin `wf-folienmaske` | Plugin deaktivieren (dann auch Buddy/KTM wieder alt) |
 | **Folien-Vorschau: Layout-Bilder korrigiert, 7 Bike-Bilder nachgebessert** (01.01.2027): 36 Layout-Kombinationen und 7 Bike-Kombinationen mit neuen Schriftmasken, Plugin `wf-folienmaske` 1.2.1. Einzelheiten und bekannte Grenzen in `folienmasken-51/LIESMICH.md`. | Plugin `wf-folienmaske` | Plugin deaktivieren (dann auch Buddy/KTM wieder alt) |
+| **Folien-Vorschau: Blaze und Voltage nachgezogen** (01.01.2027): Layout-Bilder von Blaze auf allen 12 Bikes und Voltage auf der Aprilia 125 SX mit sauberer Folie, Plugin `wf-folienmaske` 1.2.2. Einzelheiten in `folienmasken-51/LIESMICH.md`. | Plugin `wf-folienmaske` | Plugin deaktivieren (dann gelten alle ursprünglichen Masken) |
 | **Handy-Menü aktiv** (siehe unten) | Menü „Handy-Menü“ (ID 256) am Ort „Handheld-Menü“ + Widget `block-2` in „Footer Spalte 1“ | Menü-Ort leeren, Widget entfernen |
 
 ## Handy-Menü

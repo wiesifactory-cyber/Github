@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Wiesi Factory Folienmaske
  * Description: Korrigierte Schriftmasken für die Folien-Vorschau im Semi-Custom-Konfigurator (Bike- und Layout-Bilder). Ausschalten stellt die ursprünglichen Masken wieder her.
- * Version: 1.2.1
+ * Version: 1.2.2
  * Author: Wiesi Factory
  */
 if ( ! defined( 'ABSPATH' ) ) { exit; }
