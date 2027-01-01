@@ -1,0 +1,1 @@
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();await Promise.all([0,1].map(async n=>{const p=await b.newPage({viewport:{width:1600,height:1193},deviceScaleFactor:2});await p.goto('file://'+process.cwd()+`/art${n}.html`);await p.screenshot({path:`art${n}.png`})}));await b.close()})()
