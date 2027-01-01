@@ -30,6 +30,7 @@ Gemacht über den WordPress.com/Jetpack-Zugang auf wiesi-factory.at.
 | **Seite „Versand & Ablauf“** veröffentlicht unter `/versand/` (Seite 15703): Ablauf, Lieferzeit, Versandkosten AT/EU nach Verpackung, gratis ab 300 €, Bezahlung, Reklamation/Rückgabe. Verlinkt in „Footer 3“ (nach Widerrufsbelehrung) und im Handy-Menü (vor „Über uns“). Yoast-Titel und -Beschreibung gesetzt. | Seite 15703, Menüpunkte 15716, 15717 | Seite auf Entwurf, Menüpunkte löschen |
 | **Lieferzeit-Zeile erweitert** (Plugin `wf-shop-infos` 1.3.0): Factory Style (inkl. Unterkategorien) wie Semi-Custom „Lieferung 14–20 Tage nach deiner Freigabe“; Full Custom „Lieferung 14–20 Tage nach Freigabe deines finalen Designentwurfs“. Zubehör ausgenommen. Danach WP-Rocket-Cache geleert. Live geprüft. | Plugin `wf-shop-infos` | Gruppen in `wf_shop_infos_config()` anpassen |
 | **Handy-Menü aktiv** (siehe unten) | Menü „Handy-Menü“ (ID 256) am Ort „Handheld-Menü“ + Widget `block-2` in „Footer Spalte 1“ | Menü-Ort leeren, Widget entfernen |
+| **Kopfbereich am Handy fixiert** (Plugin `wf-kopf-fix` 1.0.0, 1.1.2027): Logo, Icons und Menü bleiben bis 860 px Breite beim Scrollen oben, aber nur auf Startseite, Shop, Kategorien und `/dekore-fuer-dein-bike/`. Nicht auf Produktseiten, im Warenkorb, an der Kasse und auf Infoseiten. Am PC unverändert. Live geprüft. | Plugin `wf-kopf-fix` | Plugin deaktivieren |
 
 ## Handy-Menü
 
