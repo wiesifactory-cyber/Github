@@ -51,6 +51,7 @@ Falls das Theme einmal neu gemacht wird: Das CSS gehört dann besser ins Child-T
 
 ## Bewusst nicht geändert
 
+- **Startseite**: bleibt unverändert (Vorgabe vom 1.1.2027). Das gilt auch für die vorgeschlagenen Modell-Links, Titel und Texte aus der Shop-Prüfung.
 - **Beta Kotflügel** in der KTM-Kategorie: Er ist absichtlich allen Marken zugeordnet (universell), von Michael bestätigt.
 - **Hero „Get your New style – AND BE DIFFERENT!“**: bleibt bewusst (Michaels Botschaft). Es wird an einer neuen Startseite gearbeitet, daher vorerst keine Änderung am Startbild.
 - **Meta-Description der Startseite**: Das Feld wird von der Seite nicht angenommen (kein Jetpack-SEO aktiv).
