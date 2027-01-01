@@ -1,0 +1,18 @@
+// node test.js lokal|live  : öffnet Produktseiten, wählt Bike + Full Holo, meldet geladene Maske, speichert Bild
+const {chromium}=require('playwright');const fs=require('fs');const m0=process.argv[2];
+const L=[['buddy','Beta',1,1],['blaze','KTM',1,1],['influ','Derbi',5,5],['survivor','Rieju',9,9],['voltage','Sherco',10,10],['pornstar','Aprilia',7,7],['lava-stripe','Aprilia',5,5],['dark-blum','Sherco',3,3],['rose-blum','KTM',7,7],['white-starchaser','Derbi',11,11],['castles','KTM',2,2],['festus','KTM',4,4],['skandi','KTM',8,8]];const V4={schrift:[3,7,11],layout:[1,5,7,9,10]};const soll=(a,n)=>a=='schrift'?([9,10].includes(n)?`/uploads/2026/12/wf-folie-schrift-${n}`:`200 /plugins/wf-folienmaske/wf-folie-schrift-${n}-v${V4.schrift.includes(n)?4:3}.webp`):(V4.layout.includes(n)?`200 /plugins/wf-folienmaske/wf-folie-layout-${n}-v${n==5?5:4}.webp`:`/uploads/2026/12/wf-folie-layout-${n}-v3.webp`);
+const neu=fs.readFileSync('v12/repl.txt','utf8').replace(/\.c$/,'');
+(async()=>{const b=await chromium.launch();let fehl=0;const eins=async([n,m,s,y])=>{
+const c=await b.newContext({viewport:{width:412,height:800},deviceScaleFactor:2,isMobile:true,hasTouch:true});
+await c.route(/stripe\.com|googletag|doubleclick/,r=>r.abort());
+if(m0=='lokal'){await c.route(new RegExp(`produkt/${n}/(\\?.*)?$`),async r=>{const a=await r.fetch();let t=await a.text();const k=t.length;t=t.replace(/lade\(\(\{[^}]*\}\)\[u\] \|\| UP \+ u\)/,()=>neu);if(!t.includes(neu))console.log(n,'NICHT ERSETZT');await r.fulfill({response:a,body:t})});
+await c.route(/plugins\/wf-folienmaske/,r=>r.fulfill({contentType:'image/webp',body:fs.readFileSync('/home/user/Github/plugins/wf-folienmaske/'+r.request().url().split('/').pop())}))}
+const p=await c.newPage();const mk=[],er=[];p.on('response',r=>{if(/wf-folie-(schrift|layout)/.test(r.url()))mk.push(r.status()+' '+r.url().replace(/.*wp-content/,''))});p.on('pageerror',e=>er.push(e.message.slice(0,80)));
+try{await p.goto(`https://wiesi-factory.at/produkt/${n}/`,{waitUntil:'domcontentloaded',timeout:40000});await p.waitForTimeout(4000);
+await p.evaluate(m=>{const s=document.querySelector('.wfs-s');s.value=[...s.options].find(o=>o.text==m).value;s.dispatchEvent(new Event('change',{bubbles:true}))},m);await p.waitForTimeout(1500);
+await p.evaluate(()=>[...document.querySelectorAll('#field_71_32 label')].find(x=>(x.dataset.text||'').startsWith('Full Holo')).click());await p.waitForTimeout(3500);
+const hol=()=>p.evaluate(async()=>{const i=document.querySelector('.flex-active-slide img.wff-ov');if(!i||i.style.display=='none')return null;const q=await (await fetch(i.src)).blob();return await new Promise(z=>{const f=new FileReader();f.onload=()=>z(f.result);f.readAsDataURL(q)})});
+const d=await hol();const wv=await p.evaluate(()=>{const t=document.querySelectorAll('.flex-control-thumbs img, .flex-control-nav a')[1];if(!t)return 'kein Daumenbild';t.click();return ''});await p.waitForTimeout(4000);const d2=await hol();
+const ok=!!d&&!!d2&&d!=d2&&mk.some(x=>x.includes(soll('schrift',s)))&&mk.some(x=>x.includes(soll('layout',y)));if(!ok)fehl++;
+console.log(ok?'OK ':'FEHLER',n,m,'| Bike',!!d,'| Layout',!!d2,wv,'|',mk.map(x=>x.replace('/plugins/wf-folienmaske/','PLUGIN ')).join(', '),er.length?'| JS: '+er.join(' ; '):'');[d,d2].forEach((z,i)=>z&&fs.writeFileSync(`v12/t/${m0}_${n}_${i}.jpg`,Buffer.from(z.split(',')[1],'base64')))}catch(e){fehl++;console.log('FEHLER',n,e.message.slice(0,150))}await c.close()};
+const q=L.filter(x=>!process.argv[3]||x[0]==process.argv[3]);await Promise.all([1,2,3,4,5].map(async()=>{while(q.length)await eins(q.shift())}));await b.close();console.log('Fehler:',fehl)})()
