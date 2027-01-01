@@ -31,6 +31,7 @@ Gemacht über den WordPress.com/Jetpack-Zugang auf wiesi-factory.at.
 | **Lieferzeit-Zeile erweitert** (Plugin `wf-shop-infos` 1.3.0): Factory Style (inkl. Unterkategorien) wie Semi-Custom „Lieferung 14–20 Tage nach deiner Freigabe“; Full Custom „Lieferung 14–20 Tage nach Freigabe deines finalen Designentwurfs“. Zubehör ausgenommen. Danach WP-Rocket-Cache geleert. Live geprüft. | Plugin `wf-shop-infos` | Gruppen in `wf_shop_infos_config()` anpassen |
 | **Cache vorladen** in WP Rocket eingeschaltet (`manual_preload` 0 → 1), am 1.1.2027. Damit werden Seiten vorab gespeichert. | WP Rocket → Cache vorladen | Schalter auf Aus |
 | **8 Seiten auf „nicht indexieren“** (Yoast, vorher ohne Vorgabe), am 1.1.2027: Portfolio-Archiv, Testseiten 15623, 15625 und 15627, Portfolio-Kategorie (Begriff 255), Wunschliste (875), MailPoet-Systemseiten 15373 und 15374. | Yoast, Beitragstyp `icyclub_portfolio` und die genannten IDs | Vorgabe je Seite auf Standard |
+| **Google-Beschreibungen** bei 17 von 49 Produkten neu eingetragen, am 1.1.2027: 9 KTM-Verkleidungen EXC/SX, 2 Airbox-Abdeckungen, Seitenteile mit Airbox, KTM 690 SMC, Husqvarna 701, Beta RR 2023–2024 und ab 2025, Verklebeservice. Die übrigen 32 sind freigegeben, aber pausiert, weil der Server langsam antwortet. | Yoast, Meta-Beschreibung | Alte Texte stehen in `08-google-beschreibungen-alt-neu.md` |
 | **Handy-Menü aktiv** (siehe unten) | Menü „Handy-Menü“ (ID 256) am Ort „Handheld-Menü“ + Widget `block-2` in „Footer Spalte 1“ | Menü-Ort leeren, Widget entfernen |
 
 ## Handy-Menü

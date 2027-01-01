@@ -1,6 +1,6 @@
-# Google-Beschreibungen: Alt und Neu (Entwurf zur Freigabe)
+# Google-Beschreibungen: Alt und Neu (freigegeben)
 
-Stand 1. Jänner 2027. **Noch nichts davon ist live.** Betrifft nur das Yoast-Feld „Meta-Beschreibung“, nicht die Produkttexte auf der Seite. Die Angaben stammen aus den Produktseiten.
+Stand 1. Jänner 2027. **Freigegeben am 1.1.2027, 17 von 49 sind live** (Liste in `07-aenderungen-im-shop.md`). Betrifft nur das Yoast-Feld „Meta-Beschreibung“, nicht die Produkttexte auf der Seite. Die Angaben stammen aus den Produktseiten.
 
 Vor der Freigabe kurz prüfen:
 - Alle 6 Echus-Helme haben im Produkttext „Farbe – grau“, auch die bunten. Das sollte im Produkttext korrigiert werden.
