@@ -65,11 +65,15 @@ void main(){
   float schrift=m.r*m.g;float hell=m.b*2.<m.r?1.:0.;
   if(silber>.5)schrift=st(.34,.58,mx*1.15-.16)*st(.4,.22,sat);
   float h=ph*1.5+px.x/520.+px.y/420.+welle*.18+L*1.5;
-  // Druckfarbe auf Folie: schimmert nur leicht durch. Weiß bleibt weiß, Schwarz deckt.
+  // Druckfarbe auf Folie: schimmert nur leicht durch. Schwarz deckt.
   float farbe=st(.22,.6,sat)*st(.12,.5,mx)*(1.-clamp(schrift,0.,1.));
   vec3 t=folie>1.5?mix(vec3(1.),.62+.62*bogen(h),.34+.5*weit):vec3(.90+.16*sin(6.2832*(h*.8)));
   c=mix(c,c*t*(1.+.28*weit)+fleck*(folie>1.5?bogen(h+.1)*.20+.05:vec3(.21,.235,.26)),farbe*.8);
   // Schrift: blanke Folie
+  // Weiß bleibt weiß, nur ein Hauch Folie scheint durch, unter der Leuchte etwas mehr
+  float weiss=st(.55,.85,mn)*st(.16,.06,sat)*(1.-clamp(schrift,0.,1.));
+  vec3 hauch=folie>1.5?.50+.50*bogen(h):vec3(.62,.66,.72)+.38*(.5+.5*sin(6.2832*(h*.8)));
+  c*=mix(vec3(1.),hauch,weiss*(folie>1.5?.055+.075*weit:.10+.10*weit));
   // Schrift: genau die Formel aus dem Shop. Steht die Sonne in der Mitte, ist das Bild gleich wie dort.
   float dreh=L-.5;vec2 P=px+vec2(220.,0.);
   float pe=abs(mod(ph+dreh*.5+1.,2.)-1.);float e=env(pe);vec3 f;
