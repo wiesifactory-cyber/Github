@@ -1,0 +1,123 @@
+# Bike | Baujahr | Art | Produkt-ID | auswahl (nur wenn der Kunde auf der Produktseite noch etwas wählen muss)
+# Baujahr: 2018-2022, ab 2018, bis 2021, 2024 oder alle
+# Zeilen mit # sind ausgeschaltet. Steht ein Bike mit derselben Art mehrmals da, gewinnt die erste lieferbare Zeile.
+
+Alle Bikes | alle | Zubehör | 191
+
+# --- Aprilia ---
+Aprilia SX/RX 50 | ab 2006 | Sitzbezug | 15583 | auswahl
+Aprilia SX/RX 50 | bis 2017 | Verkleidung | 5177
+# OFFEN Frage 1: 5680 oder 5151?
+# Aprilia SX/RX 50 | ab 2018 | Verkleidung | 5680
+# OFFEN Frage 2: Aprilia SX 125, noch kein Artikel bestätigt
+
+# --- Beta ---
+Beta RR 50 | ab 2005 | Sitzbezug | 15583 | auswahl
+Beta RR 50 | ab 2021 | Verkleidung | 5166
+Beta RR 125 | alle | Sitzbezug | 15695 | auswahl
+Beta RR 125 | ab 2021 | Verkleidung | 5166
+Beta RR 250-480 | alle | Sitzbezug | 15695 | auswahl
+# OFFEN Frage 3: Für welche Baujahre passt 5157?
+# Beta RR 50 | 2010-2020 | Verkleidung | 5157
+
+# --- Derbi ---
+Derbi Senda | ab 2000 | Sitzbezug | 15583 | auswahl
+Derbi Senda | bis 2010 | Verkleidung | 11041
+Derbi Senda | 2012-2017 | Verkleidung | 5172
+Derbi Senda | ab 2018 | Verkleidung | 5680
+# OFFEN Frage 4: passt 5172 auch für 2011?
+# Derbi Senda | 2011-2017 | Verkleidung | 5172
+Derbi DRD Racing | 2005-2010 | Sitzbezug | 15583 | auswahl
+Derbi DRD Racing | bis 2010 | Verkleidung | 11263
+Derbi DRD Pro | 2006-2014 | Sitzbezug | 15583 | auswahl
+Derbi DRD Evo | 2008-2010 | Sitzbezug | 15583 | auswahl
+
+# --- Gilera ---
+Gilera SMT | ab 2003 | Sitzbezug | 15583 | auswahl
+Gilera SMT | bis 2010 | Verkleidung | 11041
+Gilera SMT | 2012-2017 | Verkleidung | 5172
+Gilera SMT | ab 2018 | Verkleidung | 5680
+# OFFEN Frage 4: passt 5172 auch für 2011?
+# Gilera SMT | 2011-2017 | Verkleidung | 5172
+
+# --- Rieju ---
+Rieju MRT | ab 2009 | Sitzbezug | 15583 | auswahl
+# OFFEN Frage 4: passt der Bezug auch für 2007/2008?
+# Rieju MRT | 2007-2021 | Sitzbezug | 15583 | auswahl
+Rieju MRT | bis 2021 | Verkleidung | 5162
+Rieju MRT | ab 2022 | Verkleidung | 9842
+Rieju MRX / SMX / RRX 50 | 2001-2009 | Sitzbezug | 15583 | auswahl
+
+# --- KTM ---
+KTM EXC | 2012-2022 | Sitzbezug | 15583 | auswahl
+KTM EXC | 2023 | Sitzbezug | 15695 | auswahl
+KTM EXC | ab 2024 | Sitzbezug | 15583 | auswahl
+# OFFEN Frage 5: passt Nithrone für alle Baujahre?
+# KTM EXC | bis 2011 | Sitzbezug | 15695 | auswahl
+# KTM SX / SX-F | alle | Sitzbezug | 15695 | auswahl
+KTM EXC | 2009-2011 | Verkleidung | 10795
+# OFFEN Frage 4: passt 10795 auch für 2008?
+# KTM EXC | 2008 | Verkleidung | 10795
+KTM EXC | 2012-2013 | Verkleidung | 10805
+KTM EXC | 2014-2016 | Verkleidung | 10842
+KTM EXC | 2017-2019 | Verkleidung | 10855
+KTM EXC | 2020-2023 | Verkleidung | 10868
+KTM EXC | 2024-2025 | Verkleidung | 10886
+KTM EXC | 2026 | Verkleidung | 13438
+KTM SX / SX-F | 2025 | Verkleidung | 12118
+KTM 690 SMC-R | alle | Sitzbezug | 15695 | auswahl
+KTM 690 SMC-R | ab 2019 | Verkleidung | 10900
+KTM 85 SX | 2003-2024 | Sitzbezug | 15583 | auswahl
+
+# --- Husqvarna ---
+Husqvarna FE / TE | 2017-2019 | Sitzbezug | 15583 | auswahl
+Husqvarna FE / TE | 2020-2024 | Sitzbezug | 15695 | auswahl
+# OFFEN Frage 5: passt Nithrone für alle Baujahre?
+# Husqvarna FE / TE | alle | Sitzbezug | 15695 | auswahl
+Husqvarna FE / TE | 2015-2016 | Verkleidung | 11094
+Husqvarna FE / TE | 2017-2019 | Verkleidung | 11078
+Husqvarna FE / TE | 2020-2023 | Verkleidung | 11062
+Husqvarna FE / TE | 2024 | Verkleidung | 11054
+Husqvarna 701 | ab 2016 | Sitzbezug | 15583 | auswahl
+Husqvarna 701 | ab 2021 | Verkleidung | 11290
+
+# --- Weitere Marken, nur Sitzbezug (laut Modellliste im BKS-Konfigurator) ---
+CPI SM / SX 50 | 2005-2015 | Sitzbezug | 15583 | auswahl
+Fantic XMF | ab 2017 | Sitzbezug | 15583 | auswahl
+Fantic 50er | ab 1997 | Sitzbezug | 15583 | auswahl
+Generic Trigger 50 | 2006-2016 | Sitzbezug | 15583 | auswahl
+Masai 50er | ab 2012 | Sitzbezug | 15583 | auswahl
+MBK X-Limit | 1996-2011 | Sitzbezug | 15583 | auswahl
+Peugeot XP7 | 2011-2015 | Sitzbezug | 15583 | auswahl
+Peugeot XP6 / XPS | ab 1997 | Sitzbezug | 15583 | auswahl
+Sherco SM 50 | ab 2013 | Sitzbezug | 15583 | auswahl
+Sherco 50er | ab 2006 | Sitzbezug | 15583 | auswahl
+Vent 50-125 cc | ab 2018 | Sitzbezug | 15583 | auswahl
+Vent 50er | ab 2018 | Sitzbezug | 15583 | auswahl
+Vent 125er | ab 2018 | Sitzbezug | 15583 | auswahl
+Yamaha DT 50 / DTR / DTX | 2003-2011 | Sitzbezug | 15583 | auswahl
+Yamaha WR250F / WR450F | 2007-2014 | Sitzbezug | 15583 | auswahl
+Yamaha WR125X / WR125R / WR250X / WR250R | 2008-2016 | Sitzbezug | 15583 | auswahl
+Honda CRF 450R / 450RX | 2017-2024 | Sitzbezug | 15583 | auswahl
+Honda CRF 250R / 450R | 2013-2017 | Sitzbezug | 15583 | auswahl
+Honda CRF 450R | 2005-2008 | Sitzbezug | 15583 | auswahl
+Honda CR 500 | 1992-2001 | Sitzbezug | 15583 | auswahl
+Honda CR 250 | 1987 | Sitzbezug | 15583 | auswahl
+Honda CR 125 | 1987 | Sitzbezug | 15583 | auswahl
+Honda CRM 125 | 1997-1999 | Sitzbezug | 15583 | auswahl
+Husqvarna alle Modelle | 2002-2013 | Sitzbezug | 15583 | auswahl
+Husqvarna TE 125 / 150 / 250 / 300 | ab 2024 | Sitzbezug | 15583 | auswahl
+Husqvarna TE / FE / TC / FC 125-501 | 2017-2019 | Sitzbezug | 15583 | auswahl
+Husqvarna SMS / SM / WRE 125 | 2007-2012 | Sitzbezug | 15583 | auswahl
+Husqvarna 701 Supermoto / Enduro | ab 2016 | Sitzbezug | 15583 | auswahl
+Kawasaki KX 450 / KXF 450 | 2019-2023 | Sitzbezug | 15583 | auswahl
+Kawasaki KX250F / KX450F | 2006-2008 | Sitzbezug | 15583 | auswahl
+Kawasaki KDX125 | 1990-1994 | Sitzbezug | 15583 | auswahl
+Kawasaki KX65 | ab 2000 | Sitzbezug | 15583 | auswahl
+Kawasaki KLX110 | 2002-2009 | Sitzbezug | 15583 | auswahl
+KTM EXC / EXC-F / XC-W 125-500 | 2017-2022 | Sitzbezug | 15583 | auswahl
+KTM 400 / 450 / 530 EXC & XC-W | 2008-2011 | Sitzbezug | 15583 | auswahl
+KTM 400 / 450 / 520 / 525 EXC | 2000-2007 | Sitzbezug | 15583 | auswahl
+Suzuki RMZ 250 | 2007-2018 | Sitzbezug | 15583 | auswahl
+Suzuki RM 125 | 2001-2008 | Sitzbezug | 15583 | auswahl
+Suzuki RM 85 | 2002-2024 | Sitzbezug | 15583 | auswahl
